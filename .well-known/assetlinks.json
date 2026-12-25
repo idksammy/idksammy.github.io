@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.idksammy.twa",
+    "sha256_cert_fingerprints": ["B0:75:8A:A2:F3:69:AB:6B:E0:F3:59:D6:66:91:12:C4:54:9F:BB:84:7C:E9:14:9D:BC:BF:33:57:D9:62:7B:C0"]
+  }
+}]
